@@ -3,7 +3,7 @@ ShopSmart: Your Digital Grocery Store Experience
 
 
 Drive Link :
-https://drive.google.com/drive/folders/1KRcm34Go7tKh_4HFWVMM_V9FZTIrpTBu?usp=drive_link
+https://drive.google.com/drive/folders/1pnAhgx-WKgf5-upsT-rzYKVQI0mLYgqW?usp=sharing
 
 Full Video Demonstration of project
 Link: 
@@ -42,3 +42,4 @@ It provides a seamless digital shopping experience for customers and powerful to
 - **Database**: MongoDB (Mongoose)
 - **Authentication**: JWT, bcrypt
 - **Deployment**: GitHub Pages (frontend), Render (backend — optional)
+
